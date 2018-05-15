@@ -5,6 +5,8 @@
 created(){
   b: this.a
 }。
+
+
 注意：1.从vuex获取数据后若要赋值，都不要在data里直接赋值。  
       2.在mounted赋值也可以，不过必须保证data里不进行赋值，否则数据会叠加，并且data里赋值的数据会undefined。
 
