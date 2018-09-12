@@ -1,0 +1,1 @@
+解决:不能把委托元素绑定在document上， 例如$(document).on()这样是无效的, 把document换成里面容器的选择器就可以
