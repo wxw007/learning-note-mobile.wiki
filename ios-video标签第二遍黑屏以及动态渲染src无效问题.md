@@ -3,6 +3,6 @@ ios下如果视频是有隐藏显示这种效果控制的，在第一次视频�
 
 ios给video的src赋值失效问题：
 解决：
-``` var videoSrc = data.videoUrl;//新的视频播放地址
+``` var videoSrc = 'src地址'
  document.getElementById("videoid").src=videoSrc ;
  document.getElementById("videoid").play();```
